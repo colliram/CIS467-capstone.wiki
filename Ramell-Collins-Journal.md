@@ -1,2 +1,3 @@
 1-7-2019: 
-3 hours - created group github and personal journal, built group discord, researched systems for best developing the application and summarized them in the discord, added quick links in the discord for easy navigation from there and invited all members to all described resources
+3 hours - created group github and personal journal, built group discord, researched systems for best developing the application and summarized them in the discord, added quick links in the discord for easy navigation from there and invited all members to all described resources, also completed the git tutorial,
+ “This certifies that I have completed the assigned github reading / exercises.".
