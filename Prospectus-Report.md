@@ -6,7 +6,7 @@
 
 **Logun DeLeon:** put stuff here
 ## Anticipation of Growth Areas
-**Tristan James:** I hope to gain more experience in mobile development through this project, as the experience I have currently is very basic. I will gain experience in creating a multi-platform application, as well as experience in using libraries and frameworks to accomplish our goals. Maybe something here about websites depending on what the sponsor wants from us
+**Tristan James:** I hope to gain more experience in mobile development through this project, as the experience I have currently is very basic. I will gain experience in creating a multi-platform mobile application, as well as experience in using libraries and frameworks to accomplish our goals. I hope this will expand my experience of dealing with clients greatly, as it is a field that I have not had any experience in.
 
 **Ramell Collins:** put stuff here
 
