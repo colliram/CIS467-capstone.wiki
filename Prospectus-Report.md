@@ -15,13 +15,16 @@
 ## Background
 The transition from high school can be extremely challenging to the mental welfare of students. The pressure of academics, social life, and finding new purpose can create or make mental disorders apparent to others. GVSU's Counseling Center wants to have a resource created for faculty to help guide them with dealing with students that may be experiencing a mental health issue. They hope for this to expand beyond GVSU to other schools, where mental health can be dealt with much more systemically.
 ## Description of Intended Features/Backlog
-1. Cross-platform mobile application (iOS and Android)
-2. Display different health concerns
-3. Each concern has its own set of information
-4. Information can take the form of audio, video, text, and links to campus resources
+1. Cross-platform mobile application (iOS and Android).
+2. Display different health concerns.
+3. Each concern has its own set of information.
+4. Information can take the form of audio, video, text, and links to campus resources.
+5. Information will be taken from a website specified by the sponsor.
+6. Information may be editable from some other application, will be determined after meeting with sponsor.
 ## Anticipated Platform/Tooling
-* Ionic framework for creating a cross-platform mobile application
-* Unspecified resource for finding the relevant information about mental health concerns, and the information for dealing with them.
+* Framework for creating a cross-platform mobile application, Flutter and Ionic are being evaluated and will be chosen after meeting with sponsor.
+* Unspecified resource for finding the relevant information about mental health concerns, and the information for dealing with them, will be chosen after meeting with sponsor.
+* ReactJS may be used for creating view of application.
 
 ## Relevant Ethical Principals
 3.07. Strive to fully understand the specifications for software on which they work.
