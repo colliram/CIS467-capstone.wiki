@@ -21,12 +21,13 @@ The transition from high school can be extremely challenging to the mental welfa
 4. Information may be set from a web application, will be determined after meeting with sponsor.
 5. Information can take the form of audio, video, text, and links to campus resources.
 6. Information will be taken from a website specified by the sponsor.
+7. App may be authenticated and used only by GVSU logins.
  
 ## Anticipated Platform/Tooling
 * Framework for creating a cross-platform mobile application, Flutter and Ionic are being evaluated and will be chosen after meeting with sponsor.
 * Unspecified resource for finding the relevant information about mental health concerns, and the information for dealing with them, will be chosen after meeting with sponsor.
 * ReactJS may be used for creating view of mobile and web application.
-* 
+* Use GVSU's authentication service for authentication in app.
 
 ## Relevant Ethical Principals
 3.07. Strive to fully understand the specifications for software on which they work.
