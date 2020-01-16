@@ -32,18 +32,18 @@ We have our first meeting scheduled for January 21st, so we'll have a more solid
 * Use GVSU's authentication service for authentication in app.
 
 ## Relevant Ethical Principals
+1.01. Accept full responsibility for their own work.
+
 3.07. Strive to fully understand the specifications for software on which they work.
-
-5.04. Assign work only after taking into account appropriate contributions of education and experience tempered with a desire to further that education and experience.
-
-8.06 Improve their knowledge of this Code, its interpretation, and its application to their work.
-
-5.03. Ensure that software engineers know the employer’s policies and procedures for protecting passwords, files and information that is confidential to the employer or confidential to others.
-
-8.02. Improve their ability to create safe, reliable, and useful quality software at reasonable cost and within a reasonable time.
 
 3.08. Ensure that specifications for software on which they work have been well documented, satisfy the users’ requirements and have the appropriate approvals.
 
 3.10. Ensure adequate testing, debugging, and review of software and related documents on which they work.
 
-1.01. Accept full responsibility for their own work.
+5.03. Ensure that software engineers know the employer’s policies and procedures for protecting passwords, files and information that is confidential to the employer or confidential to others.
+
+5.04. Assign work only after taking into account appropriate contributions of education and experience tempered with a desire to further that education and experience.
+
+8.02. Improve their ability to create safe, reliable, and useful quality software at reasonable cost and within a reasonable time.
+
+8.06 Improve their knowledge of this Code, its interpretation, and its application to their work.
