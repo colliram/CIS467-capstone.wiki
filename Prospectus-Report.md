@@ -4,16 +4,18 @@
 
 **Ramell Collins:** Put stuff here
 
-**Logun DeLeon:** put stuff here
+**Logun DeLeon:** Logun is a Computer Science and Mathematics Double Major. His primary strengths lie in back-end programming, but he has an interest in learning some aspects of front-end development as it may be useful in the future. He has experience working with large amounts of data in Python, but that doesn't seem too valuable for this project. Logun has developed a simple Go app in Xamarin Forms, and he has done some small tests in with Android development. He has worked in Python, Java, C, C++, SQL, and JavaScript. 
 ## Anticipation of Growth Areas
 **Tristan James:** I hope to gain more experience in mobile development through this project, as the experience I have currently is very basic. I will gain experience in creating a multi-platform mobile application, as well as experience in using libraries and frameworks to accomplish our goals. I hope this will expand my experience of dealing with clients greatly, as it is a field that I have not had any experience in.
 
 **Ramell Collins:** put stuff here
 
-**Logun DeLeon:** put stuff here
+**Logun DeLeon:** I hope to gain more experience with mobile application development. While I have some experience with Xamarin, there is still a lot of room for growth in this area. This is especially true when considering technologies like React Native, Ionic, and Flutter. These technologies are very popular, and it is important to keep up with current technologies. All in all, I prefer back-end work, but I'm excited to grow in my front-end skills.
 # Project Description
 ## Background
 The transition from high school can be extremely challenging to the mental welfare of students. The pressure of academics, social life, and finding new purpose can create or make mental disorders apparent to others. GVSU's Counseling Center wants to have a resource created for faculty to help guide them with dealing with students that may be experiencing a mental health issue. They hope for this to expand beyond GVSU to other schools, where mental health can be dealt with much more systemically.
+
+We have our first meeting scheduled for January 21st, so we'll have a more solid understanding of the project requirements and features then. Thus, the features and tooling described in this Prospectus Report are described as precise as we can, given the information we have right now.
 ## Description of Intended Features/Backlog
 1. Cross-platform mobile application (iOS and Android).
 2. Display different health concerns.
@@ -24,7 +26,7 @@ The transition from high school can be extremely challenging to the mental welfa
 7. App may be authenticated and used only by GVSU logins.
  
 ## Anticipated Platform/Tooling
-* Framework for creating a cross-platform mobile application, Flutter and Ionic are being evaluated and will be chosen after meeting with sponsor.
+* Framework for creating a cross-platform mobile application, Flutter and Ionic are being evaluated and will be chosen after meeting with the sponsor.
 * Unspecified resource for finding the relevant information about mental health concerns, and the information for dealing with them, will be chosen after meeting with sponsor.
 * ReactJS may be used for creating view of mobile and web application.
 * Use GVSU's authentication service for authentication in app.
@@ -35,3 +37,13 @@ The transition from high school can be extremely challenging to the mental welfa
 5.04. Assign work only after taking into account appropriate contributions of education and experience tempered with a desire to further that education and experience.
 
 8.06 Improve their knowledge of this Code, its interpretation, and its application to their work.
+
+5.03. Ensure that software engineers know the employer’s policies and procedures for protecting passwords, files and information that is confidential to the employer or confidential to others.
+
+8.02. Improve their ability to create safe, reliable, and useful quality software at reasonable cost and within a reasonable time.
+
+3.08. Ensure that specifications for software on which they work have been well documented, satisfy the users’ requirements and have the appropriate approvals.
+
+3.10. Ensure adequate testing, debugging, and review of software and related documents on which they work.
+
+1.01. Accept full responsibility for their own work.
