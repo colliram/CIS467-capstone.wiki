@@ -2,6 +2,9 @@
 
 I researched Ionic and Flutter as we believe we'd like to use one of those.
 
+1/14/2020: 0.1 hours
+Signed up for ZenHub and installed the extension.
+
 1/15/2020: 0.5 hours
 
 I researched ethics principals and updated the Prospectus Report with related principals and my strengths and areas of growth.
