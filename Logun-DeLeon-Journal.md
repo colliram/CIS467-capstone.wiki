@@ -1,3 +1,7 @@
-1/9/2020: 9:45 AM - 10:45 AM - 1 hour
+1/9/2020: 1 hour
 
 I researched Ionic and Flutter as we believe we'd like to use one of those.
+
+1/15/2020: 0.5 hours
+
+I researched ethics principals and updated the Prospectus Report with related principals and my strengths and areas of growth.
