@@ -1,7 +1,7 @@
 # Overview
 
 # Languages
-
+The main languages we will be using is TypeScript and SCSS. These are used for the I don't know which parts
 # Frameworks, APIs, Libraries
 
 # Code Repository Organization
