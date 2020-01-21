@@ -6,3 +6,6 @@ Creation and formatting of Prospectus Report in github wiki, work on report in p
 
 1/14 (.1 hours)
 Created and set up Zenhub board
+
+1/21 (1.5 hour)
+Met with our sponsor and took notes throughout the meeting, transcribed notes into a Google Doc, created, framed, and worked on Feasibility Study and Presentation.
