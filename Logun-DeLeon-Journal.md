@@ -9,3 +9,6 @@ Signed up for ZenHub and installed the extension.
 1/15/2020: 0.5 hours
 
 I researched ethics principals and updated the Prospectus Report with related principals and my strengths and areas of growth.
+
+1/26/2020: 1 hour
+I worked on the feasibility study with Ramell and Tristan.
