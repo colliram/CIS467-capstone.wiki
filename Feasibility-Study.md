@@ -30,3 +30,7 @@ the second non-trivial requirement will be ensuring the client and server API's 
 # Test Plan
 Since most of this application is UI based, a significant portion of testing will be done manually. These manual tests will involve the whole system involving the web application and the mobile app across several devices.
 # Deliverables and Sprint Plan
+## Sprint 1
+## Sprint 2
+## Sprint 3
+## Sprint 4
