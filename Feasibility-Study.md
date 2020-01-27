@@ -24,13 +24,22 @@ the second non-trivial requirement will be ensuring the client and server API's 
 # WireFrames
 
 # Division of Labor
+As it currently stands, Logun will be focusing more on getting the web application and the multiple instances of the mobile application to cooperate to update the mobile application when information is updated from the web application. Ramell will be focusing more on component architecture and designing the systems with which the project will use to populate the information through the entire code base. Tristan will be focused on developing each of the views and populating the incoming data across all views and components in the application
 
 # Work Policies
+Each member of the team will be taking on issues independently from the list of what is required in the current sprint. Once a solution has been developed the member will place the code modifications up for approval via PR to merge their work into the develop branch of the application github. At least one person will need to review and approve the code going into the develop branch. At the end of a sprint all members will test the current application and approve it to merge develop into master.
 
 # Test Plan
 Since most of this application is UI based, a significant portion of testing will be done manually. These manual tests will involve the whole system involving the web application and the mobile app across several devices.
 # Deliverables and Sprint Plan
 ## Sprint 1
+basic view development, Component development, router implementation, ensure all members have code base installed and functional.
 ## Sprint 2
+apply client information to local storage on the mobile app and apply information to views and components to create a more realistic sample, develop web application for updating information remotely
 ## Sprint 3
+develop solution to enable server and client communicating. explore hosting and authentication on GV servers
 ## Sprint 4
+harden our solution, upload application to android and IOS stores, extensive testing on update functionalities
+
+
+### These sprints are subject to change as the solution is developed
