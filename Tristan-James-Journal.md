@@ -9,3 +9,9 @@ Created and set up Zenhub board
 
 1/21 (1.5 hour)
 Met with our sponsor and took notes throughout the meeting, transcribed notes into a Google Doc, created, framed, and worked on Feasibility Study and Presentation.
+
+1/26 (1 hour)
+Discord call and collaborative work on feasibility study
+
+1/27 (.5 hours)
+Discord call and collaborative work on feasibility presentation
