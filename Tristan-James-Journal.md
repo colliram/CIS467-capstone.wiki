@@ -15,3 +15,6 @@ Discord call and collaborative work on feasibility study
 
 1/27 (.5 hours)
 Discord call and collaborative work on feasibility presentation
+
+1/28 (.5 hours)
+More work on feasibility study, general polishing and adding info
