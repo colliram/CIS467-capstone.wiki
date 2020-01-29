@@ -13,3 +13,7 @@ I researched ethics principals and updated the Prospectus Report with related pr
 1/26/2020: 1 hour
 
 I worked on the feasibility study with Ramell and Tristan.
+
+1/27/2020: 0.5 hours
+
+Finished feasibility presentation during Discord call
