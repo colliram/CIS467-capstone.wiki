@@ -17,3 +17,7 @@ I worked on the feasibility study with Ramell and Tristan.
 1/27/2020: 0.5 hours
 
 Finished feasibility presentation during Discord call
+
+2/4/2020: 2 hours
+
+Worked in Ionic and tried implementing and researching the infinite scroll bar.
