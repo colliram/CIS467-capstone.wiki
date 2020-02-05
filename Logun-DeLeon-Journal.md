@@ -21,3 +21,5 @@ Finished feasibility presentation during Discord call
 2/4/2020: 2 hours
 
 Worked in Ionic and tried implementing and researching the infinite scroll bar.
+
+Running Total: 5 hours
