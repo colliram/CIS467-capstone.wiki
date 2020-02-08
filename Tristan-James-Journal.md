@@ -21,3 +21,6 @@ More work on feasibility study, general polishing and adding info
 
 2/4 (3 hours)
 Work on creating a login page view
+
+2/8 (.5 hours)
+Created Sprint Report 1 and basic formatting, filled in the Introduction and parts of the intended progress and problems encountered sections.
