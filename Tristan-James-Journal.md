@@ -18,3 +18,6 @@ Discord call and collaborative work on feasibility presentation
 
 1/28 (.5 hours)
 More work on feasibility study, general polishing and adding info
+
+2/4 (3 hours)
+Work on creating a login page view
