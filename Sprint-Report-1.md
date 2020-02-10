@@ -12,7 +12,7 @@ Our main goal for Sprint 1 is the creation of various components and views for t
 ### Scripting Issues
 Tristan encountered problems with installing the Ionic framework for quite some time. This made it so he could not see any progress that he was making on his own machine. It turned out to be a problem with permissions on his own machine, not allowing remote signed scripts to run. This issue has been solved.
 ### TypeScript and Ionic Syntax
-Logun and Tristan do not have much experience in TypeScript or in using Ionic, so the syntax of language and framework were quite troublesome. This meant that progress was slow due to lack of knowledge and constant reference to online sources. This is slowly being solved by using the development environment.
+Logun and Tristan do not have much experience in TypeScript or in using Ionic, so the syntax of language and framework were quite troublesome. This meant that progress was slow due to a lack of knowledge and constant reference to online sources. This is slowly being solved by using the development environment. After working through the components both Logun and Tristan were much more comfortable working in Ionic, and so we believe there will be much more progress in the next sprint.
 # Projected Progress
 # Update of Burn Down Chart
 # Conclusion
