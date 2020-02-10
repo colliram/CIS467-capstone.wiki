@@ -1,5 +1,5 @@
 # Introduction
-Our group is tasked with creating a mobile app and web app for GVSU's Counseling Center to guide faculty and staff into dealing with students exhibiting mental health issues. Our solution involves using the Ionic framework to create the various views and UI necessary for the mobile and web app. Our work has been divided as such: Tristan (Creating Views), Ramell (Creating components), Logun (Creating interaction between web and mobile).
+Our group is tasked with creating a mobile app and web app for GVSU's Counseling Center to guide faculty and staff into dealing with students exhibiting mental health issues. Our solution involves using the Ionic framework to create the various views and UI necessary for the mobile and web app. Our work has been divided as such: Tristan (Creating Views), Ramell (Creating components), Logun (Creating interaction between web and mobile). Since we decided that building the mobile app components and views was important to implement before our meeting with our sponsor on Thursday, Logun worked on the components with Ramell.
 
 In this report, we describe our intended progress, progress reflection, and problems we encountered in Sprint 1 and projected progress for Sprint 2.
 # Intended Progress
