@@ -26,4 +26,8 @@ Worked in Ionic and tried implementing and researching the infinite scroll bar.
 
 Created slides component for looping horizontal scroll and a mock infinite scroll vertically.
 
+2/10/2020: 1 hour
+
+Worked on sprint report 1.
+
 Running Total: 10 hours
