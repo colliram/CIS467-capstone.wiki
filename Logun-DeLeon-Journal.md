@@ -30,4 +30,4 @@ Created slides component for looping horizontal scroll and a mock infinite scrol
 
 Worked on sprint report 1.
 
-Running Total: 10 hours
+Running Total: 11 hours
