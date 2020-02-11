@@ -18,9 +18,9 @@ Logun and Tristan do not have much experience in TypeScript or in using Ionic, s
 We seem to be on track for our sprint, so we are projecting that we will get a version of the mobile app that better reflects what our sponsor wants finished early in the start of Sprint 2. Also, we will apply the client's information into the app's local storage so that the app will display the actual information. With most of the mobile application development out of the way, development on the web app can begin.
 # Update of Burndown Chart
 ### Summary
-Below is our burndown chart. We had some trouble with assigning our story points and moving our tasks to the specific pipelines to reflect our progress. We did not take into account moving our issues once we were finished, and our burndown chart reflects that.
+Below is a link to our burndown chart. We had some trouble with assigning our story points and moving our tasks to the specific pipelines to reflect our progress. We did not take into account moving our issues once we were finished, and our burndown chart reflects that.
 
-This sprint largely reflects a learning curve of us with Ionic and with using Zenhub as a project management suite.
+This sprint largely reflects a learning curve of us with Ionic and with using Zenhub as a project management suite. Our story points we assigned based on the level of difficulty, with 1 being the easiest and 3 the hardest, each with respect to the person on each issue. We accomplished a good amount of story points, but we expect to handle more in the next sprint as we become more accommodated working with Ionic and each other.
 
 ### Burndown chart link
 [Burndown chart](https://i.imgur.com/MW8mulc.png)
