@@ -18,6 +18,8 @@ Logun and Tristan do not have much experience in TypeScript or in using Ionic, s
 Our ZenHub went largely ignored throughout most of this Sprint. This led to confusion as to which person was working on which issue, as well as where it should be in our pipelines and the amount of story points each should be. Most of this was figured out through contacting each other on Discord. We ended up assigning story points and moving things down the pipelines as we finished our issues. We plan on using the assign feature to assign ourselves to the issue we are working on to avoid confusion, assigning story points once we take on an issue, and move the issues to their correct place on our board to fix our management problems.
 # Projected Progress
 We seem to be on track for our sprint, so we are projecting that we will get a version of the mobile app that better reflects what our sponsor wants finished early in the start of Sprint 2. Also, we will apply the client's information into the app's local storage so that the app will display the actual information. With most of the mobile application development out of the way, development on the web app can begin.
+
+We do not have a team velocity established yet, so we have no relevant information to plan our backlog for the upcoming Sprint nor any deviations.
 # Update of Burndown Chart
 ### Summary
 Below is a link to our burndown chart. We had some trouble with assigning our story points and moving our tasks to the specific pipelines to reflect our progress. We did not take into account moving our issues once we were finished, and our burndown chart reflects that.
