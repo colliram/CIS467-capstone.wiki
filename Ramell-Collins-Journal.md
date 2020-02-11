@@ -23,3 +23,11 @@
 2-3-2020:
 2 hours - added header text styling functions to theme and added header and picture props and elements to scrollTiles
 
+2-6-2020:
+3 hours - developed first iteration of field component waiting for horizontal scroll component to finish. developed a better dropown scroll card, need to add picture wrapper inside
+
+2-9-2020:
+1 hour - did some research on implementing local storage for ionic (concern that transpile may need some special code to work in all systems). wrote out some sample code for it.
+
+2-10-2020:
+2 hours - reviewed PR for tristan and merged updated develop into own branch looked over necessary changes for demo on Thursday demo and planned components necessary for it. worked on sprint report
