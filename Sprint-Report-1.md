@@ -23,6 +23,6 @@ Below is our burndown chart. We had some trouble with assigning our story points
 This sprint largely reflects a learning curve of us with Ionic and with using Zenhub as a project management suite.
 
 ### Burndown chart
-![](https://imgur.com/MW8mulc)
+![burndown chart](https://imgur.com/MW8mulc)
 # Conclusion
 In conclusion, we have achieved the majority of our goals, but there were issues getting started. We finished creating many of the components and views we will need for the app, but we did not start working on the web app.
