@@ -22,7 +22,7 @@ We seem to be on track for our sprint, so we are projecting that we will get a v
 ### Summary
 Below is a link to our burndown chart. We had some trouble with assigning our story points and moving our tasks to the specific pipelines to reflect our progress. We did not take into account moving our issues once we were finished, and our burndown chart reflects that.
 
-This sprint largely reflects a learning curve of us with Ionic and with using ZenHub as a project management platform. Our story points we assigned based on the level of difficulty, with 1 being the easiest and 3 the hardest, each with respect to the person on each issue. We accomplished a good amount of story points, but we expect to handle more in the next sprint as we become more accommodated working with Ionic and each other.
+This sprint largely reflects a learning curve of us with Ionic and with using ZenHub as a project management platform. Our story points we assigned based on the level of difficulty, with 1 being the easiest and 3 the hardest, each with respect to the person on each issue. We accomplished a good amount of story points, but we expect to handle more in the next sprint as we become more accommodated working with Ionic and each other. Our issue involving creating a local store is being pushed back to Sprint 2, as it is not entirely finished.
 
 ### Burndown chart link
 [Burndown chart](https://i.imgur.com/MW8mulc.png)
