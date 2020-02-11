@@ -24,3 +24,6 @@ Work on creating a login page view
 
 2/8 (.5 hours)
 Created Sprint Report 1 and basic formatting, filled in the Introduction and parts of the intended progress and problems encountered sections.
+
+2/10 (2 hours)
+Created the card component and worked on Sprint Report 1.
