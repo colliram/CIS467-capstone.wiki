@@ -16,6 +16,13 @@ Tristan encountered problems with installing the Ionic framework for quite some 
 Logun and Tristan do not have much experience in TypeScript or in using Ionic, so the syntax of language and framework were quite troublesome. This meant that progress was slow due to a lack of knowledge and constant reference to online sources. This is slowly being solved by using the development environment. After working through the components both Logun and Tristan were much more comfortable working in Ionic, so we believe there will be much more progress in the next sprint.
 # Projected Progress
 We seem to be on track for our sprint, so we are projecting that we will get a version of the mobile app that better reflects what our sponsor wants finished early in the start of Sprint 2. Also, we will apply the client's information into the app's local storage so that the app will display the actual information. With most of the mobile application development out of the way, development on the web app can begin.
-# Update of Burn Down Chart
+# Update of Burndown Chart
+### Summary
+Below is our burndown chart. We had some trouble with assigning our story points and moving our tasks to the specific pipelines to reflect our progress. We did not take into account moving our issues once we were finished, and our burndown chart reflects that.
+
+This sprint largely reflects a learning curve of us with Ionic and with using Zenhub as a project management suite.
+
+### Burndown chart
+
 # Conclusion
 In conclusion, we have achieved the majority of our goals, but there were issues getting started. We finished creating many of the components and views we will need for the app, but we did not start working on the web app.
