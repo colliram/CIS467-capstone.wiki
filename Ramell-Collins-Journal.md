@@ -31,3 +31,12 @@
 
 2-10-2020:
 2 hours - reviewed PR for tristan and merged updated develop into own branch looked over necessary changes for demo on Thursday demo and planned components necessary for it. worked on sprint report
+
+2-17-2020:
+2 hours - attempted to fix store hydration and observable issues caused by dependency injection.
+
+2-22-2020:
+1 hour - altered slide tile component to allow for customer design
+
+2-24-2020:
+4 hours - updated slide tile component and balanced design. created model for guidetiles, created store to hold all data, added datastore to store hierarchy and created loop rendering methods as base for data rendering the app.
