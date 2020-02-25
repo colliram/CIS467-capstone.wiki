@@ -34,8 +34,8 @@ Worked on sprint report 1.
 
 Created a mock-up FAQ view
 
-2/24/2020: 3 hours
+2/24/2020: 6 hours
 
-Created the server that will store our data and worked on the Sprint 2 Presentation.
+Created the server that will store our data and worked on the Sprint 2 Presentation. Also, I modified the FAQ view slightly.
 
-Running Total: 15 hours
+Running Total: 18 hours
