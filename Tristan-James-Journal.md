@@ -30,3 +30,6 @@ Created the card component and worked on Sprint Report 1.
 
 2/21 (1.25 hour)
 Created input wrapper component and began on Sprint Presentation, formatting and project progress.
+
+2/24 (.5 hours)
+Worked on my own section of the presentation.
