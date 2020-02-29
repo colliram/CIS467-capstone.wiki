@@ -33,3 +33,6 @@ Created input wrapper component and began on Sprint Presentation, formatting and
 
 2/24 (.5 hours)
 Worked on my own section of the presentation.
+
+2/29 (1 hour)
+Worked on issue regarding modal design and updating to match issue.
