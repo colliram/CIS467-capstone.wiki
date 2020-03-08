@@ -38,4 +38,9 @@ Created a mock-up FAQ view
 
 Created the server that will store our data and worked on the Sprint 2 Presentation. Also, I modified the FAQ view slightly.
 
+3/8/2020: 3 hours
+
+
+Spun up the web app and embedded the mobile app within it.
+
 Running Total: 18 hours
