@@ -40,7 +40,6 @@ Created the server that will store our data and worked on the Sprint 2 Presentat
 
 3/8/2020: 3 hours
 
-
 Spun up the web app and embedded the mobile app within it.
 
-Running Total: 18 hours
+Running Total: 21 hours
