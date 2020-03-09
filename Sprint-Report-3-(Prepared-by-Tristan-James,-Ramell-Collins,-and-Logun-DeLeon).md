@@ -6,11 +6,11 @@ In this report, we describe our intended progress, progress reflection, and prob
 ### Web App
 
 ### Mobile App
-We intended to have the necessary components and views completed for our mobile app that can be filled with dummy data. 
+We intended to have the necessary components and views completed for our mobile app that can be filled with dummy data. We want this so our app can be dynamic and change with the changes made inside of our web app can be reflected in the mobile app. Tristan set out to create the modal component. Ramell set out to BLANK. Logun set out to BLANK.
 # Progress Reflection
-
+For the most part, we have made good progress this sprint regardless of how much work we gave ourselves. The mobile app is basically complete, so now more attention can be made toward the web app and its interaction with the mobile app. Tristan created the modal component. Ramell did BLANK. Logun did BLANK.
 # Problems Encountered
-
+### I'm not sure of any guys
 # Projected Progress
 
 # Update of Burndown Chart
