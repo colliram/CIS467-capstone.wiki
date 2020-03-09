@@ -4,15 +4,17 @@ Our group is tasked with creating a mobile app and web app for GVSU's Counseling
 In this report, we describe our intended progress, progress reflection, and problems we encountered in Sprint 3 and projected progress for Sprint 4.
 # Intended Progress
 ### Web App
-We intended to HELP GUYS I DONT REALLY KNOW
+We intended to get a basic web app spun-up with the current mobile app embedded in the side. Also, we wanted to establish communication between that web app and the mobile app through the REST server. Logun set out to do this work.
 ### Mobile App
-We intended to have the necessary components and views completed for our mobile app that can be filled with dummy data. We want this so our app can be dynamic and change with the changes made inside of our web app can be reflected in the mobile app. Tristan set out to create the modal component. Ramell set out to BLANK. Logun set out to BLANK.
+We intended to have the necessary components and views completed for our mobile app that can be filled with dummy data. We want this so our app can be dynamic and change with the changes made inside of our web app can be reflected in the mobile app. Tristan set out to create the modal component. Ramell set out to BLANK.
 # Progress Reflection
-For the most part, we have made good progress this sprint regardless of how much work we gave ourselves. The mobile app is basically complete, so now more attention can be made toward the web app and its interaction with the mobile app. Tristan created the modal component. Ramell did BLANK. Logun did BLANK.
+For the most part, we have made good progress this sprint regardless of how much work we gave ourselves. The mobile app is almost functionally complete, so now more attention can be made toward the web app and its interaction with the mobile app. There is still some styling to do so that the app looks clean and professional. Tristan created the modal component. Ramell did BLANK.
+
+Logun was able to create the web app with the mobile app embedded within. He didn't account for the fact that he didn't have to work over Spring Break when initially set his expectations. Ultimately, he started work on creating the client-side for the mobile app, but he wasn't able to finish that work.
 # Problems Encountered
-### I'm not sure of any guys
+Logun had some issues getting the mobile app to behave and stay contained to one part of the screen while embedding it into the web app. This problem was swiftly handled once he discovered the iframe (and how to use it in this context).
 # Projected Progress
-We are on track with this sprint, so for the most part main development on the mobile application will be halted so more resources can be put into the web application. The last thing that needs to be added to the mobile application is GVSU's authentication services, but it should be relatively easy to implement into our system, as well as basic SCSS styling. SOMETHING SOMETHING SOMETHING WEB APP
+We are on track with this sprint, so for the most part, main development on the mobile application will be halted so more resources can be put into the web application. The last thing that needs to be added to the mobile application is GVSU's authentication services, but it should be relatively easy to implement into our system, as well as basic SCSS styling. We can import our components from the mobile app and reuse most of the code so it shouldn't be difficult to create the views we need for the web app. In sprint 4, we should have done some styling of the mobile app, created the web app views, and have the web app and mobile app talking to the REST server.
 
 Our team velocity chart says SOMETHING SOMETHING SOMETHING.
 # Update of Burndown Chart
