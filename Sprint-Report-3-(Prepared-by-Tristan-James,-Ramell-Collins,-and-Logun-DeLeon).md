@@ -4,7 +4,7 @@ Our group is tasked with creating a mobile app and web app for GVSU's Counseling
 In this report, we describe our intended progress, progress reflection, and problems we encountered in Sprint 3 and projected progress for Sprint 4.
 # Intended Progress
 ### Web App
-
+We intended to HELP GUYS I DONT REALLY KNOW
 ### Mobile App
 We intended to have the necessary components and views completed for our mobile app that can be filled with dummy data. We want this so our app can be dynamic and change with the changes made inside of our web app can be reflected in the mobile app. Tristan set out to create the modal component. Ramell set out to BLANK. Logun set out to BLANK.
 # Progress Reflection
@@ -12,16 +12,18 @@ For the most part, we have made good progress this sprint regardless of how much
 # Problems Encountered
 ### I'm not sure of any guys
 # Projected Progress
+We are on track with this sprint, so for the most part main development on the mobile application will be halted so more resources can be put into the web application. The last thing that needs to be added to the mobile application is GVSU's authentication services, but it should be relatively easy to implement into our system, as well as basic SCSS styling. SOMETHING SOMETHING SOMETHING WEB APP
 
+Our team velocity chart says SOMETHING SOMETHING SOMETHING.
 # Update of Burndown Chart
 ### Summary
-Below is a link to our burndown chart. We had some trouble with assigning our story points and moving our tasks to the specific pipelines to reflect our progress. We did not take into account moving our issues once we were finished, and our burndown chart reflects that.
+Below is a link to our burndown chart. A lot of stuff was finished at the end of the sprint, due to spring break happening in the middle of it. So a majority was started on a weekend and finished on the weekend before the end of the sprint.
 
-This sprint largely reflects a learning curve of us with Ionic and with using ZenHub as a project management platform. Our story points we assigned based on the level of difficulty, with 1 being the easiest and 3 the hardest, each with respect to the person on each issue. We accomplished a good amount of story points, but we expect to handle more in the next sprint as we become more accommodated working with Ionic and each other. Our issue involving creating a local store is being pushed back to Sprint 2, as it is not entirely finished.
-
+This sprint reflects the near completion of the mobile app and the start of the web app. Almost all of the issues we assigned during this sprint was completed, and only BLANK was pushed back to the next sprint.
 ### Burndown chart link
-[Burndown chart](https://i.imgur.com/MW8mulc.png)
+[Burndown chart](https://google.com/)
 
 # Teamwork Reflection
-
+Our team worked well over this break, considering the amount of work we accomplished was minimal. Our Discord stayed relatively quiet as we kept to ourselves to prevent spreading COVID-19
 # Conclusion
+We achieved a good amount of the goals we set out for ourselves this sprint. The only remaining parts to complete with the mobile app is styling and authentication, so that can be put on hold so we can spend more time developing the web application. The web app has this much progress #---;----;----# crab
