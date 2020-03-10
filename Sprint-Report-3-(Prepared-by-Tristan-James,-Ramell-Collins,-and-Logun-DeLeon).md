@@ -6,9 +6,9 @@ In this report, we describe our intended progress, progress reflection, and prob
 ### Web App
 We intended to get a basic web app spun-up with the current mobile app embedded in the side. Also, we wanted to establish communication between that web app and the mobile app through the REST server. Logun set out to do this work.
 ### Mobile App
-We intended to have the necessary components and views completed for our mobile app that can be filled with dummy data. We want this so our app can be dynamic and change with the changes made inside of our web app can be reflected in the mobile app. Tristan set out to create the modal component. Ramell set out to BLANK.
+We intended to have the necessary components and views completed for our mobile app that can be filled with dummy data. We want this so our app can be dynamic and change with the changes made inside of our web app can be reflected in the mobile app. Tristan set out to create the modal component for several views to take advantage of. Ramell set out to BLANK.
 # Progress Reflection
-For the most part, we have made good progress this sprint regardless of how much work we gave ourselves. The mobile app is almost functionally complete, so now more attention can be made toward the web app and its interaction with the mobile app. There is still some styling to do so that the app looks clean and professional. Tristan created the modal component. Ramell did BLANK.
+For the most part, we have made good progress this sprint regardless of how much work we gave ourselves. The mobile app is almost functionally complete, so now more attention can be made toward the web app and its interaction with the mobile app. There is still some styling to do so that the app looks clean and professional. Tristan created the modal component for use in multiple views. Ramell did BLANK.
 
 Logun was able to create the web app with the mobile app embedded within. He didn't account for the fact that he didn't have to work over Spring Break when initially set his expectations. Ultimately, he started work on creating the client-side for the mobile app, but he wasn't able to finish that work.
 # Problems Encountered
@@ -16,7 +16,7 @@ Logun had some issues getting the mobile app to behave and stay contained to one
 # Projected Progress
 We are on track with this sprint, so for the most part, main development on the mobile application will be halted so more resources can be put into the web application. The last thing that needs to be added to the mobile application is GVSU's authentication services, but it should be relatively easy to implement into our system, as well as basic SCSS styling. We can import our components from the mobile app and reuse most of the code so it shouldn't be difficult to create the views we need for the web app. In sprint 4, we should have done some styling of the mobile app, created the web app views, and have the web app and mobile app talking to the REST server.
 
-Our team velocity chart says SOMETHING SOMETHING SOMETHING.
+Our team [velocity chart](https://imgur.com/Wh9PcX1) shows our average amount of story points to be 11. Our amount of story points for this sprint is far higher than any of the rest. This is due to us getting better at estimating how many story points each task is worth. Another contributing factor is that we have tasks that have more story points, and this sprint also fell during spring break, which we took advantage of. We hope to amend this through accomplishing our tasks that we did not during this sprint in the next, and better use the info our velocity chart gives us.
 # Update of Burndown Chart
 ### Summary
 Below is a link to our burndown chart. A lot of stuff was finished at the end of the sprint, due to spring break happening in the middle of it. So a majority was started on a weekend and finished on the weekend before the end of the sprint.
