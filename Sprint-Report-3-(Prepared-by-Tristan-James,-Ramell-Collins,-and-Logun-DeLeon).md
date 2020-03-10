@@ -23,7 +23,7 @@ Below is a link to our burndown chart. A lot of stuff was finished at the end of
 
 This sprint reflects the near completion of the mobile app and the start of the web app. Almost all of the issues we assigned during this sprint were pushed back to the next sprint, since they were tasks with lots of story points. Significant progress was made on each, but the burndown chart does not reflect that since it only cares about completion not partial completion.
 ### Burndown chart link
-[Burndown chart](https://google.com/)
+[Burndown chart](https://imgur.com/cyAdIaC)
 
 # Teamwork Reflection
 Our team worked well over this break, considering the amount of work we accomplished was minimal. Our Discord stayed relatively quiet as we kept to ourselves to prevent spreading COVID-19
