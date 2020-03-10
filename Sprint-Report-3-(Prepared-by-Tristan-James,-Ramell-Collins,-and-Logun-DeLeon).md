@@ -21,11 +21,11 @@ Our team [velocity chart](https://imgur.com/Wh9PcX1) shows our average amount of
 ### Summary
 Below is a link to our burndown chart. A lot of stuff was finished at the end of the sprint, due to spring break happening in the middle of it. So a majority was started on a weekend and finished on the weekend before the end of the sprint.
 
-This sprint reflects the near completion of the mobile app and the start of the web app. Almost all of the issues we assigned during this sprint was completed, and only BLANK was pushed back to the next sprint.
+This sprint reflects the near completion of the mobile app and the start of the web app. Almost all of the issues we assigned during this sprint were pushed back to the next sprint, since they were tasks with lots of story points. Significant progress was made on each, but the burndown chart does not reflect that since it only cares about completion not partial completion.
 ### Burndown chart link
 [Burndown chart](https://google.com/)
 
 # Teamwork Reflection
 Our team worked well over this break, considering the amount of work we accomplished was minimal. Our Discord stayed relatively quiet as we kept to ourselves to prevent spreading COVID-19
 # Conclusion
-We achieved a good amount of the goals we set out for ourselves this sprint. The only remaining parts to complete with the mobile app is styling and authentication, so that can be put on hold so we can spend more time developing the web application. The web app has this much progress #---;----;----# crab
+We achieved a good amount of the goals we set out for ourselves this sprint. The only remaining parts to complete with the mobile app is styling and authentication, so that can be put on hold so we can spend more time developing the web application. The web app has had some work done on it, but since we all can work on it more, more progress is expected on it for the next sprint.
