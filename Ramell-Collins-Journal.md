@@ -40,3 +40,9 @@
 
 2-24-2020:
 4 hours - updated slide tile component and balanced design. created model for guidetiles, created store to hold all data, added datastore to store hierarchy and created loop rendering methods as base for data rendering the app.
+
+3-2-2020:
+5 hours - finished fixing the observer issue halting the project, began updating the data population models
+
+3-5-2020:
+3 hours - finished search bar and implemented search bar functionality to search through data models, emailed client to try and get more information for finishing the models
