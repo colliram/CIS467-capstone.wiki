@@ -26,7 +26,7 @@ This sprint reflects the near completion of the mobile app and the start of the 
 [Burndown chart](https://imgur.com/cyAdIaC)
 
 # Teamwork Reflection
-every member of the team showed interest in fulfilling some work toward this project even with spring break coming on. little was done, but it overall doesn't affect our forward momentum as we have already done most of the work required for this project. in the next sprint we will all be geared toward finishing everything for the mobile app and getting as much as possible done on the web app
+Every member of the team showed interest in fulfilling some work toward this project even with spring break coming on. Little was done, but it overall doesn't affect our forward momentum as we have already done most of the work required for this project. In the next sprint, we will all be geared toward finishing everything for the mobile app and getting as much as possible done on the web app
 
 # Conclusion
 We achieved a good amount of the goals we set out for ourselves this sprint. The only remaining parts to complete with the mobile app is styling and authentication, so that can be put on hold so we can spend more time developing the web application. The web app has had some work done on it, but since we all can work on it more, more progress is expected on it for the next sprint.
