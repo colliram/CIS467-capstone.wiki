@@ -37,5 +37,5 @@ Worked on my own section of the presentation.
 2/29 (1 hour)
 Worked on issue regarding modal design and updating to match issue.
 
-3/9 (.5 hours)
-Created, templated, and worked on the Sprint 3 report
+3/9 (1 hour)
+Created, templated, and worked on the Sprint 3 report. Added background, charts, projected progress, intended progress, progress reflection, conclusion, and update of burndown chart.
