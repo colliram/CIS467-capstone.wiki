@@ -50,4 +50,4 @@ Started working on the mobile app client and worked on sprint report 3.
 
 Established the connection between the mobile app and the server. They talk now.
 
-Running Total: 25 hours
+Running Total: 30 hours
