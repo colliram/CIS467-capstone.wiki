@@ -50,4 +50,8 @@ Started working on the mobile app client and worked on sprint report 3.
 
 Established the connection between the mobile app and the server. They talk now.
 
-Running Total: 30 hours
+3/23/20: 7 hours
+
+Applied Ramell's changes to my own and updated the app to reflect that. Squashed some bugs related to the merge and attempted to work on the client for the web app.
+
+Running Total: 37 hours
