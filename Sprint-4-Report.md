@@ -22,12 +22,12 @@ We made some really important progress during this sprint. The app is now almost
 Our [Velocity Chart](https://imgur.com/ODnjFXz) shows our average story points to be 8.67, with our last two sprints being very low compared to that. Our lack of story point accomplishments can be fetched up to the Coronavirus utterly disrupting our way of life. Even though we all went home, it is a large adjustment to go from a largely academic environment to a homely one. We hope to amend this problem through our quarantines hopefully allowing us the boredom to put our heads down and get this project done.
 
 # Burndown Chart
-As previously mentioned, a lot happened these past two weeks. We've all been busy adjusting to our new schedules and going home, so many of our story points were completed at the very end of the sprint.
+As previously mentioned, a lot happened these past two weeks. We've all been busy adjusting to our new schedules and going home, so many of our story points were completed at the very end of the sprint or not at all. This adjustment to a sedentary life puts a greater toll on the mind than one might think. Just like the previous sprint, this shows our near completion of our mobile application and us putting our brainpower toward the web application.
 
 [Burndown Chart](https://imgur.com/XwM289p.png)
 
 # Teamwork Reflection
-The Discord group died down a bit while everyone was finding their bearings during this crazy week. However, there isn't really any issue with our teamwork. We are all continuing to make progress on the app.
+The Discord group died down a bit while everyone was finding their bearings during this crazy week. However, there isn't really any issue with our teamwork. We are all continuing to make progress on the app, and communicate with each other when we need to. 
 
 # Conclusion
-Extenuating circumstances meant we made slightly less progress than we wanted, but a global pandemic will do that to you. As we all adjust to the quarantine, Sprint 5 will go much smoother.
+Extenuating circumstances meant we made slightly less progress than we wanted, but a global pandemic will do that to you. As we all adjust to the quarantine, Sprint 5 will go much smoother, and hopefully will show the completion of our mobile application and the modularity the web application will provide our sponsor.
