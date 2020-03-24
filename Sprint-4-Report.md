@@ -20,7 +20,7 @@ We made some really important progress during this sprint. The app is now almost
 # Burndown Chart
 As previously mentioned, a lot happened these past two weeks. We've all been busy adjusting to our new schedules and going home, so many of our story points were completed at the very end of the sprint.
 
-![https://imgur.com/a/mYv6KFI](https://imgur.com/a/mYv6KFI)
+<blockquote class="imgur-embed-pub" lang="en" data-id="a/7WuxXpe"><a href="//imgur.com/a/7WuxXpe"></a></blockquote><script async src="//s.imgur.com/min/embed.js" charset="utf-8"></script>
 
 # Teamwork Reflection
 The Discord group died down a bit while everyone was finding their bearings during this crazy week. However, there isn't really any issue with our teamwork. We are all continuing to make progress on the app.
