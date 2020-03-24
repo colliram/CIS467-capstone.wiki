@@ -19,10 +19,12 @@ Before Tristan could make any progress, school closed down and Tristan flew back
 # Projected Progress
 We made some really important progress during this sprint. The app is now almost entirely rendered from a JSON file, and it is able to update from the server. Sprint 5 will be spent polishing the mobile app, adding the GVSU authentication, and finishing the web app. As mentioned in the previous sprint report, most web app views should be buildable from the mobile app components. By the end of Sprint 5, we should have something very close to our finished product.
 
+Our [Velocity Chart](https://imgur.com/ODnjFXz) shows our average story points to be 8.67, with our last two sprints being very low compared to that. Our lack of story point accomplishments can be fetched up to the Coronavirus utterly disrupting our way of life. Even though we all went home, it is a large adjustment to go from a largely academic environment to a homely one. We hope to amend this problem through our quarantines hopefully allowing us the boredom to put our heads down and get this project done.
+
 # Burndown Chart
 As previously mentioned, a lot happened these past two weeks. We've all been busy adjusting to our new schedules and going home, so many of our story points were completed at the very end of the sprint.
 
-[Imgur](https://i.imgur.com/XwM289p.png)
+[Burndown Chart](https://imgur.com/XwM289p.png)
 
 # Teamwork Reflection
 The Discord group died down a bit while everyone was finding their bearings during this crazy week. However, there isn't really any issue with our teamwork. We are all continuing to make progress on the app.
