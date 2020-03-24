@@ -39,3 +39,6 @@ Worked on issue regarding modal design and updating to match issue.
 
 3/9 (1 hour)
 Created, templated, and worked on the Sprint 3 report. Added background, charts, projected progress, intended progress, progress reflection, conclusion, and update of burndown chart.
+
+3/24 (.5 hours)
+Modified and added to Sprint 4 report
