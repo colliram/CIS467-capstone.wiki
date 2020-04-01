@@ -42,3 +42,12 @@ Created, templated, and worked on the Sprint 3 report. Added background, charts,
 
 3/24 (.5 hours)
 Modified and added to Sprint 4 report
+
+3/29 (.1 hours)
+Sent email to professor about logo and authentication
+
+3/30 (.2 hours)
+Shared professor email with group and updated stories
+
+3/31 (3 hours)
+Researched and played with Firebase Google Authentication for mobile application
