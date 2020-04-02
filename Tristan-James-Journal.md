@@ -51,3 +51,6 @@ Shared professor email with group and updated stories
 
 3/31 (3 hours)
 Researched and played with Firebase Google Authentication for mobile application
+
+4/1 (2 hours)
+More trying to figure out Firebase authentication for mobile app
