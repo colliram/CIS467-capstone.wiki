@@ -54,4 +54,8 @@ Established the connection between the mobile app and the server. They talk now.
 
 Applied Ramell's changes to my own and updated the app to reflect that. Squashed some bugs related to the merge and attempted to work on the client for the web app.
 
-Running Total: 37 hours
+4/5/20: 4 hours
+
+More work on web app. Created a simple, undecorated UI. The embedded app refreshes with new data.
+
+Running Total: 41 hours
