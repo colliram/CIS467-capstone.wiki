@@ -57,3 +57,12 @@ More trying to figure out Firebase authentication for mobile app
 
 4/2 (3 hours)
 (Hopeful) completion of authentication for the mobile application
+
+4/4 (.5 hours)
+Got web app spinning up properly
+
+4/5 (.5 hours)
+Web app firebase console started and beginning of authentication coding for web app
+
+4/6 (4 hours)
+Web app authentication mostly complete, work on presentation
