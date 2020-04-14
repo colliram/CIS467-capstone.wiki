@@ -70,4 +70,4 @@ Web app authentication mostly complete, work on presentation
 4/13 (2.5 hours)
 Talked with the boys and made sure everything I did worked for them, and finished authentication and web app
 
-Total: 
+Total: 30.15 hours
