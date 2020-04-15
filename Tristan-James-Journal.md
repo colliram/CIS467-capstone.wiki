@@ -70,4 +70,10 @@ Web app authentication mostly complete, work on presentation
 4/13 (2.5 hours)
 Talked with the boys and made sure everything I did worked for them, and finished authentication and web app
 
-Total: 30.15 hours
+4/14 (1 hour)
+Talked with the boys, worked on lightning talk, poster, and abstract
+
+4/15 (.5 hours)
+Recorded lightning talk, edited, and uploaded materials
+
+Total: 31.65 hours
