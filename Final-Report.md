@@ -57,3 +57,20 @@ Logun has learned
 
 
 # Conclusion
+
+### Lessons Learned
+
+
+
+### Difficulties
+
+We faced a number of difficulties throughout this project. The main one was Logun and Tristan's unfamiliarity with React and non-professional experience with coding. This meant that the whole team started at different points in education and experience, leading to a slow start and many complications with the code due to lack of understanding.
+
+The Coronavirus epidemic lead to some drastic changes in our normal lives, which heavily impacted our work on this project. Tristan spent an entire sprint having to travel back home to Oregon and move out due to this, Ramell lost his job YOU CAN TAKE THIS OUT IF YOU WANT, and Logun INSERT SOB STORY HERE. We all had to learn how to work with us all in different time zones, new environments, and how to be effective in a completely online schooling system. This also affected our communication with our sponsor and each other, leading to more disarray.
+
+### Future Work
+The initial hope of this project by the counseling center is for it to go beyond Grand Valley State University to other schools. Ramell is going to continue to work with our sponsor over the summer to get the web application and mobile application ready for deployment.
+
+### Keys to Success
+
+We found that we were fairly well prepared to take this project on from our previous experiences at GVSU and in our professional lives. Organization and setting expectations is highly important to succeed in this course, as there are due dates only every two weeks. Consistent communication also helped us out, as it is what drives us to fix our mistakes and make sure that everyone is on the same page. This communication is not only important between team members, but with the sponsor as well to keep them engaged with us and not forget.
