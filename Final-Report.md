@@ -60,7 +60,7 @@ Logun has learned
 
 ### Lessons Learned
 
-
+We learned that everyone comes from different places in experiences and education. It is important to let people grow their own way and not expect everyone to be at the highest level or the same level. People learn at their own pace. It is also important to communicate consistently. It's what helped us learn, fix mistakes, and keep everyone informed of our current status. Organization of the project is highly important, as well as making sure that everyone is contributing.
 
 ### Difficulties
 
