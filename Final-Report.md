@@ -67,8 +67,8 @@ Tristan has learned much more about React, hybrid application development, mobil
 
 Ramell has learned
 
-Logun has learned
-
+Logun has deeply enhanced his knowledge of TypeScript, and by extension, JavaScript. Before, he had a working knowledge of how to operate in JavaScript. Now, he understands the language much more. As a professional, this knowledge in JavaScript will be indispensable as JavaScript is a very popular language with many uses. One such use, React, was exposed to Logun while developing this app. He learned how to use React hooks and modify state-dependent variables. He also learned about the Ionic Framework which was very helpful in creating the app. Before, he had some experience in Xamarin, another framework for creating cross-platform apps. Increasing his knowledge of these frameworks will definitely be useful in the future.
+ 
 
 # Conclusion
 
@@ -80,7 +80,7 @@ We learned that everyone comes from different places in experiences and educatio
 
 We faced a number of difficulties throughout this project. The main one was Logun and Tristan's unfamiliarity with React and non-professional experience with coding. This meant that the whole team started at different points in education and experience, leading to a slow start and many complications with the code due to lack of understanding.
 
-The Coronavirus epidemic lead to some drastic changes in our normal lives, which heavily impacted our work on this project. Tristan spent an entire sprint having to travel back home to Oregon and move out due to this, Ramell lost his job YOU CAN TAKE THIS OUT IF YOU WANT, and Logun INSERT SOB STORY HERE. We all had to learn how to work with us all in different time zones, new environments, and how to be effective in a completely online schooling system. This also affected our communication with our sponsor and each other, leading to more disarray.
+The Coronavirus epidemic lead to some drastic changes in our normal lives, which heavily impacted our work on this project. Tristan spent an entire sprint having to travel back home to Oregon and move out due to this, Ramell lost his job YOU CAN TAKE THIS OUT IF YOU WANT, and Logun had issues adjusting to the quarantine and online classes. We all had to learn how to work with us all in different time zones, new environments, and how to be effective in a completely online schooling system. This also affected our communication with our sponsor and each other, leading to more disarray.
 
 ### Future Work
 The initial hope of this project by the counseling center is for it to go beyond Grand Valley State University to other schools. Ramell is going to continue to work with our sponsor over the summer to get the web application and mobile application ready for deployment.
