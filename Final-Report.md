@@ -14,8 +14,10 @@ The mobile application utilizes the Ionic framework for React, created in the Ty
 Other sections here probably
 
 
-### Firebase
-Firebase is 
+### Firebase and Authentication
+Firebase provides more tools than just authentication. They provide hosting, database storage, and all sorts of goodies. We chose to use this because of its simplicity and interconnection with Google. GVSU's emails are wrapped in Google's suite of services, and with being able to set a domain for what accounts can use our application lets us allow only GVSU faculty and staff access the application with their already existing accounts. Firebase's authentication also allows us to view all of the users that have signed into our application, so we can manage our users if we need to.
+
+Upon opening the app and pressing the login button, users are redirected to GVSU's central login service, where they can sign in with their username and password. Upon logging in, Firebase checks that the login was successful, and once that is done they are allowed to access the application. With Firebase and MobX, when closing and opening the application, we can verify that the user has already signed in on the device, and pressing the login button does not redirect but just allows access to the application.
 
 
 
@@ -24,7 +26,11 @@ The web application also uses Ionic and Firebase. Instead of Google Authenticati
 
 Other sections here probably
 
-### Firebase
+### Firebase and Authentication
+Unlike the previous use of Firebase in the mobile application, this time we use an email and password chain for allowing users access to the web application. We need tighter security on this as we only want those that have the professional credentials to have the tools for modifying the mobile application.
+
+Users are currently redirected to a login screen upon entering the url, where submission of an authorized username and password will allow them to access the rest of the application. Once they are authorized, they are given access to sign up new users by entering an email and password. We only keep the state of the authorized user during the session, so once they close the web app they will no longer be logged in, and will have to login again to access. With Firebase we can manage the users that have been created for this application. We can add a user there, or remove users.
+
 
 # Software Engineering Code of Ethics and Professional Practice
 
