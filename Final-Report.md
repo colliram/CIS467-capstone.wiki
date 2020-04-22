@@ -9,8 +9,22 @@ The counseling center informed our team that faculty and staff were supposed to 
 The mobile application has a login wall to prevent students from accessing the information. The Ionic Framework that we are using lets us create our applications to work on all devices, from iOS, to Android, and internet browsers. The framework uses React, and uses MobX for holding the storage of information and state of the application. Firebase is being used for our authentication method, as it allows us to use the Google Authentication for our mobile application so it is compatible with GVSU faculty and staff accounts. It is also used for the web application, but for registered emails and passwords, not utilizing Google Authentication. The communication from the web app and the mobile app is done through I DO NOT KNOW.
 
 # Mobile Application
+The mobile application utilizes the Ionic framework for React, created in the TypeScript language. This means that this project is broken down into interchangeable components. We also use MobX to handle whether a user has logged in, and to populate the information on our application. We also use Firebase's Google Authentication service for authorizing our users, since GVSU's account system is hooked in with Google.
+
+Other sections here probably
+
+
+### Firebase
+Firebase is 
+
+
 
 # Web Application
+The web application also uses Ionic and Firebase. Instead of Google Authentication, it uses an email and password system for users to login, as we do not want any GVSU member to be able to access this.
+
+Other sections here probably
+
+### Firebase
 
 # Software Engineering Code of Ethics and Professional Practice
 
