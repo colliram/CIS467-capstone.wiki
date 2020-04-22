@@ -76,4 +76,13 @@ Talked with the boys, worked on lightning talk, poster, and abstract
 4/15 (.5 hours)
 Recorded lightning talk, edited, and uploaded materials
 
-Total: 31.65 hours
+4/20 (1 hour)
+Work on final report.
+
+4/21 (.15 hours)
+More work on final report
+
+4/22 (1 hour)
+Poster presentation
+
+Total: 33.8 hours
